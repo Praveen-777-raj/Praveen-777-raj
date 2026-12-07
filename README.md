@@ -641,6 +641,10 @@ No separate image file is required in this repository.
 
 <!-- ==================== GITHUB ANALYTICS ==================== -->
 
+<!-- ==================== GITHUB ANALYTICS ==================== -->
+
+<!-- ==================== GITHUB ANALYTICS ==================== -->
+
 <h2 align="center">✦ GitHub Analytics ✦</h2>
 
 <p align="center">
@@ -648,17 +652,23 @@ No separate image file is required in this repository.
 </p>
 
 <div align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Praveen-777-raj&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&ring_color=EF93C4"/>
-<img src="https://github-readme-stats.vercel.app/api?username=Praveen-777-raj&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=C2185B&icon_color=FF69B4&text_color=333333&ring_color=EF93C4" width="49%" alt="GitHub Statistics"/>
-</picture>
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Praveen-777-raj&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0&langs_count=8"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Praveen-777-raj&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=C2185B&text_color=333333&langs_count=8" width="41%" alt="Most Used Languages"/>
-</picture>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Praveen-777-raj&amp;theme=radical" width="100%" alt="GitHub Profile Summary"/>
+</div>
+
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Praveen-777-raj&amp;theme=radical" width="48%" alt="GitHub Statistics"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Praveen-777-raj&amp;theme=radical" width="48%" alt="Repository Languages"/>
+</div>
+
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Praveen-777-raj&amp;theme=radical" width="48%" alt="Most Used Languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Praveen-777-raj&amp;theme=radical&amp;utcOffset=5.5" width="48%" alt="Productive Time"/>
 </div>
 
 <br/>
+
+---
+---
 
 <!-- ==================== GITHUB STREAK ==================== -->
 
@@ -675,17 +685,31 @@ No separate image file is required in this repository.
 
 <!-- ==================== ACTIVITY GRAPH ==================== -->
 
+<!-- ==================== CONTRIBUTION ACTIVITY ==================== -->
+
+<!-- ==================== CONTRIBUTION ACTIVITY ==================== -->
+
 <h2 align="center">✦ Contribution Activity ✦</h2>
 
-<div align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Praveen-777-raj&bg_color=0D1117&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=EF93C4&hide_border=true&custom_title=Praveenraj%20E%20Contribution%20Graph"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Praveen-777-raj&bg_color=FFFFFF&color=C2185B&line=FF69B4&point=EF93C4&area=true&area_color=F8BBD0&hide_border=true&custom_title=Praveenraj%20E%20Contribution%20Graph" width="100%" alt="GitHub Contribution Activity Graph"/>
-</picture>
-</div>
+<p align="center">
+<i>Every contribution represents a step towards growth.</i>
+</p>
+
+<p align="center">
+<img src="https://ghchart.rshah.org/EF93C4/Praveen-777-raj" width="100%" alt="GitHub Contribution Calendar"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/Praveen-777-raj">
+<img src="https://img.shields.io/badge/View_My_Contributions-FF69B4?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Contributions"/>
+</a>
+</p>
 
 <br/>
 
+---
+
+---
 ---
 
 <!-- ==================== CONTRIBUTION SNAKE ==================== -->
@@ -716,88 +740,25 @@ markers surrounding the following section.
               CONTRIBUTION SNAKE WORKFLOW SETUP
 ============================================================
 
-STEP 1:
-Open your GitHub profile repository:
+<!-- ==================== CONTRIBUTION SNAKE ==================== -->
 
-https://github.com/Praveen-777-raj/Praveen-777-raj
+<h2 align="center">✦ Contribution Snake ✦</h2>
 
-STEP 2:
-Click Add file > Create new file.
+<p align="center">
+<i>Watch my contributions come alive!</i>
+</p>
 
-STEP 3:
-Enter the following filename:
+<div align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Praveen-777-raj/Praveen-777-raj/output/github-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Praveen-777-raj/Praveen-777-raj/output/github-snake.svg"/>
+<img src="https://raw.githubusercontent.com/Praveen-777-raj/Praveen-777-raj/output/github-snake.svg" width="100%" alt="Contribution Snake Animation"/>
+</picture>
+</div>
 
-.github/workflows/snake.yml
+<br/>
 
-STEP 4:
-Copy the YAML code below into snake.yml:
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-permissions:
-  contents: write
-
-concurrency:
-  group: contribution-snake
-  cancel-in-progress: true
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-
-    steps:
-      - name: Generate Contribution Snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: Praveen-777-raj
-          outputs: |
-            dist/github-snake.svg?color_snake=#FF69B4&color_dots=#ebedf0,#FCE4EC,#F8BBD0,#EF93C4,#FF69B4
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#FF69B4&color_dots=#161b22,#54243E,#A84D7D,#EF93C4,#FF69B4
-
-      - name: Publish Contribution Snake
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-STEP 5:
-Click Commit changes.
-
-STEP 6:
-Open the Actions tab.
-
-STEP 7:
-Select Generate Contribution Snake.
-
-STEP 8:
-Click Run workflow.
-
-STEP 9:
-Wait until the workflow completes successfully.
-
-STEP 10:
-Return to README.md and remove the comment markers
-surrounding the Contribution Snake section.
-
-If the workflow fails due to permissions, check:
-
-Settings > Actions > General > Workflow permissions
-
-The workflow is scheduled to update every day.
-
-============================================================
--->
+---
 
 <!-- ==================== LANGUAGES ==================== -->
 
@@ -814,56 +775,93 @@ The workflow is scheduled to update every day.
 
 <!-- ==================== CONNECT WITH ME ==================== -->
 
-<h2 align="center">✦ Let's Connect ✦</h2>
+<!-- ==================== CONNECT WITH ME ==================== -->
+
+<h2 align="center">✦ Let's Connect & Collaborate ✦</h2>
 
 <p align="center">
-<i>Open to career opportunities, technical collaborations, and professional networking.</i>
+<b>Great ideas begin with meaningful connections.</b>
 </p>
 
-<div align="center">
-<a href="https://www.linkedin.com/in/praveenraj-e-a309282a2/">
-<img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/Praveen-777-raj">
-<img src="https://img.shields.io/badge/GitHub-F8BBD0?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"/>
-</a>
-<a href="https://portfolio-m6dc.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-FF69B4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="mailto:praveenraj2006317133@gmail.com">
-<img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/>
-</a>
-</div>
-
-<!--
-OPTIONAL SOCIAL MEDIA BADGES
-
-Replace the placeholders with your actual social media URLs
-and remove the comment markers to display these badges.
-
-<div align="center">
-<a href="[YOUR_X_URL]">
-<img src="https://img.shields.io/badge/X-EF93C4?style=for-the-badge&logo=x&logoColor=black" alt="X"/>
-</a>
-<a href="[YOUR_INSTAGRAM_URL]">
-<img src="https://img.shields.io/badge/Instagram-F8BBD0?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram"/>
-</a>
-<a href="[YOUR_TIKTOK_URL]">
-<img src="https://img.shields.io/badge/TikTok-FF69B4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-</a>
-<a href="[YOUR_YOUTUBE_URL]">
-<img src="https://img.shields.io/badge/YouTube-EF93C4?style=for-the-badge&logo=youtube&logoColor=black" alt="YouTube"/>
-</a>
-</div>
--->
+<p align="center">
+<i>Open to career opportunities, innovative projects, technical collaborations and professional networking.</i>
+</p>
 
 <br/>
 
-<div align="center">
-<p><b>📧 Email:</b> <a href="mailto:praveenraj2006317133@gmail.com">praveenraj2006317133@gmail.com</a></p>
-<p><b>🌐 Portfolio:</b> <a href="https://portfolio-m6dc.vercel.app">portfolio-m6dc.vercel.app</a></p>
-<p><b>📍 Based in:</b> Tamil Nadu, India</p>
-</div>
+<table align="center">
+<tr>
+<td align="center" width="150">
+<a href="https://www.linkedin.com/in/praveenraj-e-a309282a2/">
+<img src="https://skillicons.dev/icons?i=linkedin" width="65" height="65" alt="LinkedIn"/>
+</a>
+<br/>
+<b>LinkedIn</b>
+<br/>
+<sub>Let's Connect</sub>
+<br/><br/>
+<a href="https://www.linkedin.com/in/praveenraj-e-a309282a2/"><img src="https://img.shields.io/badge/CONNECT-EF93C4?style=for-the-badge" alt="Connect"/></a>
+</td>
+<td align="center" width="150">
+<a href="https://github.com/Praveen-777-raj">
+<img src="https://skillicons.dev/icons?i=github" width="65" height="65" alt="GitHub"/>
+</a>
+<br/>
+<b>GitHub</b>
+<br/>
+<sub>Explore My Code</sub>
+<br/><br/>
+<a href="https://github.com/Praveen-777-raj"><img src="https://img.shields.io/badge/FOLLOW-F8BBD0?style=for-the-badge" alt="Follow"/></a>
+</td>
+<td align="center" width="150">
+<a href="https://portfolio-m6dc.vercel.app">
+<img src="https://skillicons.dev/icons?i=vercel" width="65" height="65" alt="Portfolio"/>
+</a>
+<br/>
+<b>Portfolio</b>
+<br/>
+<sub>Discover My Work</sub>
+<br/><br/>
+<a href="https://portfolio-m6dc.vercel.app"><img src="https://img.shields.io/badge/EXPLORE-FF69B4?style=for-the-badge" alt="Explore"/></a>
+</td>
+<td align="center" width="150">
+<a href="mailto:praveenraj2006317133@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" width="65" height="65" alt="Gmail"/>
+</a>
+<br/>
+<b>Email</b>
+<br/>
+<sub>Get In Touch</sub>
+<br/><br/>
+<a href="mailto:praveenraj2006317133@gmail.com"><img src="https://img.shields.io/badge/CONTACT-EF93C4?style=for-the-badge" alt="Contact"/></a>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<h3 align="center">✦ Available for Opportunities ✦</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Software_Development-EF93C4?style=flat-square&amp;logo=python&amp;logoColor=black" alt="Software Development"/>
+<img src="https://img.shields.io/badge/Embedded_Systems-F8BBD0?style=flat-square&amp;logo=arduino&amp;logoColor=black" alt="Embedded Systems"/>
+<img src="https://img.shields.io/badge/IoT-FF69B4?style=flat-square&amp;logo=espressif&amp;logoColor=white" alt="IoT"/>
+<img src="https://img.shields.io/badge/AI_%26_ML-EF93C4?style=flat-square&amp;logo=opencv&amp;logoColor=black" alt="AI and ML"/>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Status-Open_to_Work-EF93C4?style=for-the-badge&amp;labelColor=242424" alt="Open to Work"/>
+</p>
+
+<br/>
+
+<p align="center">
+📍 <b>Tamil Nadu, India</b>
+</p>
+
+<p align="center">
+<i>Let's connect, collaborate, and build something meaningful together.</i>
+</p>
 
 <br/>
 
@@ -908,7 +906,6 @@ and remove the comment markers to display these badges.
 ============================================================
                     FINAL SETUP CHECKLIST
 ============================================================
-
 PERSONAL DETAILS:
 
 Name      : Praveenraj E
